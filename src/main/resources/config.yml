@@ -1,0 +1,37 @@
+# ArmorHUD configuration
+# Format strings support MiniMessage. Placeholders per slot:
+#   <helmet>/<chestplate>/<leggings>/<boots>  ->  armor piece name, colored by durability
+#   %helmet%/%chestplate%/%leggings%/%boots%  ->  durability percentage (or empty-slot text)
+
+# Whether the HUD is enabled for players who have never toggled it.
+enabled-by-default: false
+
+format:
+  helmet: "<helmet>%helmet%<reset>"
+  chestplate: "<chestplate>%chestplate%<reset>"
+  leggings: "<leggings>%leggings%<reset>"
+  boots: "<boots>%boots%<reset>"
+
+separator: " | "
+
+empty-slot: "--"
+
+colors:
+  high: "<green>"
+  medium: "<yellow>"
+  low: "<red>"
+  empty: "<gray>"
+
+thresholds:
+  medium: 60
+  low: 30
+
+messages:
+  enabled: "<green>Armor HUD enabled."
+  disabled: "<yellow>Armor HUD disabled."
+  status-enabled: "<green>Armor HUD is currently enabled."
+  status-disabled: "<yellow>Armor HUD is currently disabled."
+  player-only: "<red>Only players can use this command."
+  no-permission: "<red>You don't have permission to use this command."
+  reloaded: "<green>ArmorHUD configuration reloaded."
+  unknown: "<red>Unknown subcommand. Use: on, off, status, reload"

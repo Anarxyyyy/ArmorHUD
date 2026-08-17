@@ -1,0 +1,16 @@
+name: ArmorHUD
+version: '1.0.0'
+main: com.armorhud.ArmorHUDPlugin
+api-version: '1.21'
+description: Shows equipped armor and its durability in the action bar.
+commands:
+  armorhud:
+    description: Toggle the armor HUD.
+    aliases: [ah]
+permissions:
+  armorhud.use:
+    description: Allows using the ArmorHUD command.
+    default: true
+  armorhud.admin:
+    description: Allows administrative ArmorHUD commands.
+    default: op
